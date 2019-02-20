@@ -15,10 +15,9 @@ Current implementation example is using docker containers.
 
 2. Select hostnames, like: `synapse.docker` and `riot.docker`
 
-3. Issue local CA certs and add them to trusted. Inspiration source: [archlinux forum post "Can I trust self-signed SSL certificate?"](https://bbs.archlinux.org/viewtopic.php?pid=1776753#p1776753)
-additionally change configs or cert filenames
+3. Issue local CA certs and add them to trusted. Inspiration source: [archlinux forum post "Can I trust self-signed SSL certificate?"](https://bbs.archlinux.org/viewtopic.php?pid=1776753#p1776753). Additionally change configs or cert filenames to run.
 
-For example, I've created `/.../testriot/` directory with two subdirs `riot` and `synapse`, where I have start scripts:
+For example, I've created `/.../testriot/` directory with two subdirs `riot` and `synapse`, where I have the scripts:
 
     ├── testriot
         ├── issueca.sh
@@ -29,7 +28,6 @@ For example, I've created `/.../testriot/` directory with two subdirs `riot` and
         │   ├── riot.im.conf
         │   └── start_riot.sh
         └── synapse
-            ├── issuecert.conf
             ├── issuecert_synapse.sh
             ├── start_synapse.sh
 
